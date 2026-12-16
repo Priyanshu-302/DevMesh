@@ -58,7 +58,7 @@ This monorepo manages three core modules using `pnpm` workspaces:
 * **MongoDB** (Local or Atlas)
 * **Groq API Key** (for agent completions)
 
-### Setup & Run
+### Setup & Run the product
 1. Install all monorepo dependencies from the root:
    ```bash
    pnpm install
